@@ -1,0 +1,87 @@
+
+         .header{
+        display:flex;
+        justify-content: space-between;
+        height:50px;
+    }
+    .left{
+        
+      
+        display:flex;
+        align-items: center;
+
+    }
+    .menu{
+        height:24px;
+        margin-left:20px;
+        margin-right:20px;
+    }
+    .logo{
+        height:24px;
+    }
+    .middle{
+        
+        flex:1;
+        margin-left:50px;
+        margin-right:100px;
+        max-width: 500px;
+        display:flex;
+        align-items:center;
+    }
+    .Searchbar{
+            font-size: 16px;
+            font-family: "Roboto",Arial;
+            flex:1;
+            height:32px;
+            padding-left:10px;
+            border-radius: 2px;
+            border-width:1px;
+            border-style:solid;
+            border-color:rgb(175, 175, 175);
+            box-shadow:inset 1px 2px 3px rba(0,0,0,0.05);
+        }
+    .search-btn{
+     width:60px;
+    height:36px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-width:1px;
+            border-style:solid;
+            border-color:rgb(175, 175, 175);
+    }
+    .search-img{
+        height:24px;
+    }
+    .voice-btn{
+    width:40px;
+    height:36px;
+    margin-left:15px;
+    border-radius:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-width:1px;
+            border-style:solid;
+            border-color:rgb(175, 175, 175);
+
+    }
+    .voice-img{
+        height:24px;
+    }
+    .right{
+        
+        width:220px;
+        display:flex;
+        align-items:center;
+        justify-content: space-evenly;
+    }
+    .icon{
+        height:24px;
+    }
+    .profile-logo{
+        width:34px;
+        border-radius:50%;
+
+    }
+   

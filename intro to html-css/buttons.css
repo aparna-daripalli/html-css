@@ -1,0 +1,53 @@
+.Subscribe{
+     font-family: "Roboto", sans-serif;
+        background-color: red;
+        color:white;
+        height: 35px;
+        width: 100px;
+        border: none;
+        
+        border-style: solid;
+     
+        margin-right: 8px;
+        cursor:pointer;
+    }
+    .Subscribe:hover{
+        opacity:0.8;
+
+    }
+    .Subscribe:active{
+        opacity:0.5;
+    }
+    .Join{
+        background-color:white;
+        width:100px;
+        height:35px;
+        border: none;
+        
+        border-style: solid;
+        border-color:rgb(27, 112, 186);
+        color: rgb(27, 112,186);
+        cursor: pointer;
+        transition: background-color 0.15s,color 0.15s;
+    }
+    .Join:hover{
+        background-color:rgb(27, 112, 186);
+        color:white
+        
+    }
+    .Tweet{
+        background-color: rgb(140, 194, 252);
+        Border-radius: 20px;
+        color:White;
+        height:35px;
+        width:100px;
+        border: none;
+        font-size: 18px;
+        font-weight: 18px;
+        margin-left: 8px;
+        cursor: pointer;
+        transition:box-shadow 0.15s;
+    }
+    .Tweet:hover{
+        box-shadow: 5px 5px 10px rgba(0, 0, 0,0.15);
+    }
